@@ -12,6 +12,7 @@ Terry is a Discord bot designed to handle Steam lobby links making them clickabl
 - `/ping` replies with pong.
 - `/checkpermissions` checks if the bot has all the required permissions in the current channel.
 - `/steamid` saves the steam id for a specific discord user.
+- `/forgetsteamid` removes your saved Steam ID and Discord tag from the lobby list.
 - `/lobby` fetches the joinlobby link from the steam profile page of a saved user.
 - `/custom` creates a custom short link.
 - `/fuckyouterry` adds the user in Terry's blacklist to never interact with it.

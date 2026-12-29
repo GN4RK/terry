@@ -16,6 +16,7 @@ module.exports = {
                     "- `/ping` replies with pong.\n" +
                     "- `/checkpermissions` checks if the bot has all the required permissions in the current channel.\n" +
                     "- `/steamid` saves the steam id for a specific discord user.\n" +
+                    "- `/forgetsteamid` removes your saved Steam ID and Discord tag from the lobby list.\n" +
                     "- `/lobby` fetches the joinlobby link from the steam profile page of a saved user.\n" +
                     "- `/custom` creates a custom short link.\n" +
                     "- `/fuckyouterry` adds the user in Terry's blacklist to never interact with it.\n" +
